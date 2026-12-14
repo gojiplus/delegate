@@ -24,7 +24,7 @@
     "@fastify/cookie": "11.1.5",
     "@fastify/helmet": "13.2.1",
     "@fastify/rate-limit": "11.3.0",
-    "@fastify/static": "10.1.11",
+    "@fastify/static": "11.0.0",
     "@fontsource/atkinson-hyperlegible-next": "5.3.1",
     "@simplewebauthn/server": "14.1.0",
     "canonicalize": "5.1.0",
